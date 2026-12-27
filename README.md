@@ -1,57 +1,49 @@
-# Greenfield International School — Custom WordPress Website
+# Greenfield International School
 
-A custom WordPress website built for **Greenfield International School** without page builders, form plugins, ACF, or third-party starter themes.
+A custom WordPress website built for the Ralecon assignment.
 
-## 1. Project Overview
+## Project Structure
 
-This repository contains:
-- **Custom Theme (`theme/greenfield/`)** — Responsive blue-and-white theme using standard WordPress templates and editable **Homepage Settings** (Settings API + Media Library).
-- **Custom Plugin (`plugin/greenfield-core/`)** — Registers the `school_news` custom post type, creates and manages the `{prefix}greenfield_enquiries` MySQL table via `dbDelta()`, handles secure frontend enquiry submissions (nonce, honeypot, PRG, server-side validation), and provides the **Parent Enquiries** admin management interface.
-- **Database Export (`database/greenfield.sql`)** — Complete MySQL dump including pages, navigation menus, sample published/draft news articles, and custom enquiries table schema.
+- `theme/greenfield/` – Custom WordPress theme.
+- `plugin/greenfield-core/` – Handles School News and Parent Enquiries.
+- `database/greenfield.sql` – Database export.
 
-## 2. Technology Stack
+## Requirements
 
-- WordPress 7.2 (compatible with 6.0+)
-- PHP 8.2 (compatible with 7.4+)
-- MySQL 9.1 / MariaDB
-- HTML5, CSS3 (Grid/Flexbox), Vanilla JavaScript
+- WAMPServer or XAMPP
+- WordPress
+- PHP 7.4 or newer
+- MySQL or MariaDB
 
-## 3. WAMPServer Requirements
+## Setup
 
-- WAMPServer (or XAMPP) with Apache, PHP 7.4+, and MySQL/MariaDB running.
-- `mod_rewrite` enabled for pretty permalinks (`/%postname%/`).
+1. Install WordPress in `C:\wamp64\www\greenfield-school`.
+2. Copy the `greenfield` theme folder into `wp-content/themes/`.
+3. Copy the `greenfield-core` plugin folder into `wp-content/plugins/`.
+4. Create a database named `greenfield-school`.
+5. Import `database/greenfield.sql` using phpMyAdmin.
+6. If your local URL is different, update the `siteurl` and `home` values in the `wp_options` table.
+7. Open the WordPress dashboard and activate the Greenfield theme and Greenfield School Core plugin.
+8. Go to **Settings → Permalinks** and click **Save Changes**.
 
-## 4. Installation Steps
+## Login
 
-1. Install WordPress locally at `C:\wamp64\www\greenfield-school`.
-2. Copy `theme/greenfield/` to `wp-content/themes/greenfield/`.
-3. Copy `plugin/greenfield-core/` to `wp-content/plugins/greenfield-core/`.
-4. Import `database/greenfield.sql` via phpMyAdmin into your database (`greenfield-school`).
-5. Update `siteurl` and `home` in `wp_options` if your local URL differs from `http://localhost/greenfield-school`.
-6. Activate the **Greenfield International School** theme and **Greenfield School Core** plugin, then click **Settings → Permalinks → Save Changes**.
+Website: http://localhost/greenfield-school/
 
-## 5. Administrator Access
+Dashboard: http://localhost/greenfield-school/wp-admin/
 
-Demo administrator credentials are **not** stored in this public repository. They are shared privately with the evaluator.
+Test administrator credentials will be shared separately.
 
-- **Local Website:** `http://localhost/greenfield-school/`
-- **Dashboard:** `http://localhost/greenfield-school/wp-admin/`
+## Features
 
-## 6. Key Features & Management
+**Homepage**
 
-- **Homepage Settings (`Dashboard → Homepage Settings`):** Edit the hero banner image (via WordPress Media Library), heading, supporting description, CTA button label, and destination URL.
-- **School News (`Dashboard → School News`):** Create, edit, publish, or delete news articles with featured images and excerpts. The homepage automatically displays the **latest three published** articles and excludes drafts.
-- **Parent Enquiries (`Dashboard → Parent Enquiries`):** View, search, filter by grade, inspect full details, and delete submitted parent enquiries stored in `{prefix}greenfield_enquiries`.
+The banner image, heading, description and button can be edited from Homepage Settings in the dashboard.
 
-## 7. Screenshots
+**School News**
 
-Add captured screenshots inside the [`screenshots/`](screenshots/) directory:
-- `homepage.png` — Homepage with hero banner, sections, and latest 3 news articles
-- `about.png` — About page
-- `admissions.png` — Admissions page
-- `contact.png` — Contact page with Google Maps embed and parent enquiry form
-- `news-archive.png` — School News listing
-- `news-single.png` — Individual news article
-- `wp-admin-homepage-settings.png` — Homepage Settings dashboard screen
-- `wp-admin-news.png` — School News management screen
-- `wp-admin-enquiries.png` — Parent Enquiries dashboard screen
+Add and manage news articles from the School News menu. The three latest published articles appear on the homepage. Each article has its own page.
+
+**Parent Enquiries**
+
+Parents can submit an enquiry using the contact form. Submitted enquiries are saved in the dashboard under Parent Enquiries, where they can be viewed and deleted.

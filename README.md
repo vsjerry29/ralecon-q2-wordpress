@@ -52,10 +52,9 @@ database/
 
 ## Test Dashboard Login
 
-Login URL: http://localhost/greenfield/wp-admin/
-
-Username: jerry
-Password: 1234
+- **URL:** `http://localhost/greenfield-school/wp-admin/`
+- **Username:** `jerry`
+- **Password:** `1234`
 
 ## Features
 

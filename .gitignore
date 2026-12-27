@@ -1,0 +1,17 @@
+# WordPress core and local configuration
+wp-config.php
+wp-config-local.php
+.htaccess
+wp-admin/
+wp-includes/
+wp-content/uploads/
+wp-content/cache/
+wp-content/upgrade/
+
+# Environment & OS files
+.env
+*.log
+.DS_Store
+Thumbs.db
+node_modules/
+vendor/

@@ -1,0 +1,12 @@
+/*
+Theme Name: Greenfield International School
+Theme URI: http://localhost/greenfield-school/
+Author: Greenfield International School
+Description: A clean, straightforward custom WordPress theme for Greenfield International School.
+Version: 2.0.0
+Requires at least: 6.0
+Requires PHP: 7.4
+Text Domain: greenfield
+*/
+
+/* Base styles are loaded from assets/css/main.css via functions.php. */

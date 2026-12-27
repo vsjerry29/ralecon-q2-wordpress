@@ -25,10 +25,8 @@
 			<div>
 				<h3 class="footer-heading">Contact</h3>
 				<p>
-					Workhub by Novel Office<br>
-					Doddanekundi Area, Graphite India Main Road,<br>
-					Whitefield, KEB Colony, Industrial Area, Mahadevapura,<br>
-					Bengaluru, Karnataka – 560048<br>
+					42 Meadowbrook Avenue<br>
+					Greenfield District, 560092<br>
 					<a href="tel:+918040001234">+91 80 4000 1234</a><br>
 					<a href="mailto:admissions@greenfield.edu">admissions@greenfield.edu</a>
 				</p>

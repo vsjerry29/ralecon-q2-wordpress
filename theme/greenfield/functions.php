@@ -71,7 +71,7 @@ function gf_homepage_settings_menu() {
 	add_menu_page(
 		'Homepage Settings',
 		'Homepage Settings',
-		'manage_options',
+		'edit_pages',
 		'greenfield-homepage-settings',
 		'gf_render_homepage_settings',
 		'dashicons-admin-home',
@@ -132,7 +132,7 @@ function gf_sanitize_homepage_settings( $input ) {
 }
 
 function gf_render_homepage_settings() {
-	if ( ! current_user_can( 'manage_options' ) ) {
+	if ( ! current_user_can( 'edit_pages' ) ) {
 		wp_die( 'You do not have permission to access this page.', 403 );
 	}
 

@@ -31,19 +31,18 @@ while ( have_posts() ) :
 			<div class="contact-details-col">
 				<div class="map-box">
 					<iframe
-						title="Workhub by Novel Office, Bengaluru — Google Map"
-						src="https://maps.google.com/maps?q=Workhub+by+Novel+Office,+Doddanekundi,+Graphite+India+Main+Road,+Whitefield,+Mahadevapura,+Bengaluru,+Karnataka+560048&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+						title="Greenfield International School Demo Location Map"
+						src="https://www.openstreetmap.org/export/embed.html?bbox=77.5600%2C12.9500%2C77.6200%2C12.9900&amp;layer=mapnik&amp;marker=12.9716%2C77.5946"
 						loading="lazy"
-						allowfullscreen
 						referrerpolicy="no-referrer-when-downgrade"
 					></iframe>
 				</div>
 
 				<div class="contact-info-block">
 					<h2>Contact Details</h2>
-					<p><strong>Address:</strong><br>Workhub by Novel Office<br>Doddanekundi Area, Graphite India Main Road,<br>Whitefield, KEB Colony, Industrial Area, Mahadevapura,<br>Bengaluru, Karnataka – 560048</p>
-					<p><strong>Phone:</strong><br><a href="tel:+918040001234">+91 80 4000 1234</a></p>
-					<p><strong>Email:</strong><br><a href="mailto:admissions@greenfield-example.edu">admissions@greenfield-example.edu</a></p>
+					<p><strong>Address (Demo):</strong><br>42 Meadowbrook Avenue<br>Greenfield District, 560092</p>
+					<p><strong>Phone (Demo):</strong><br><a href="tel:+918040001234">+91 80 4000 1234</a></p>
+					<p><strong>Email (Demo):</strong><br><a href="mailto:admissions@greenfield.edu">admissions@greenfield.edu</a></p>
 				</div>
 
 				<?php if ( trim( wp_strip_all_tags( get_the_content() ) ) ) : ?>

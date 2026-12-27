@@ -50,6 +50,13 @@ database/
 9. Activate **Greenfield Core** under Plugins.
 10. Open Settings → Permalinks and save the settings to refresh rewrite rules.
 
+## Test Dashboard Login
+
+Login URL: http://localhost/greenfield/wp-admin/
+
+Username: jerry
+Password: 1234
+
 ## Features
 
 ### Custom theme

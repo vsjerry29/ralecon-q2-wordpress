@@ -79,23 +79,12 @@ The Contact page contains a parent enquiry form with fields for parent name, ema
 
 The enquiry workflow connects a public form to WordPress's server-side request handler and a custom database table. The handler checks the form nonce, cleans submitted values, validates the email and selected grade, inserts the enquiry using the WordPress database API, and redirects back with a status value. The table is created with `dbDelta()` when the plugin is activated.
 
-## Official documentation
+## References
 
-The implementation uses WordPress core APIs. These official references explain the APIs used in the theme and plugin:
+Used the official WordPress documentation as a reference while building the website.
 
-- [Theme functions and custom functionality](https://developer.wordpress.org/themes/core-concepts/custom-functionality/)
-- [Theme setup hook: `after_setup_theme`](https://developer.wordpress.org/reference/hooks/after_setup_theme/)
-- [Theme support: `add_theme_support()`](https://developer.wordpress.org/reference/functions/add_theme_support/)
-- [Navigation menus: `register_nav_menus()`](https://developer.wordpress.org/reference/functions/register_nav_menus/)
-- [Enqueuing scripts and styles](https://developer.wordpress.org/reference/functions/wp_enqueue_script/)
-- [Settings API](https://developer.wordpress.org/plugins/settings/settings-api/)
-- [Registering custom post types](https://developer.wordpress.org/plugins/post-types/registering-custom-post-types/)
-- [Creating tables with plugins and `dbDelta()`](https://developer.wordpress.org/plugins/creating-tables-with-plugins/)
-- [WordPress database class: `wpdb`](https://developer.wordpress.org/reference/classes/wpdb/)
-- [Admin post handlers](https://developer.wordpress.org/reference/hooks/admin_post_action/)
-- [Nonces](https://developer.wordpress.org/apis/security/nonces/)
-- [Sanitizing data](https://developer.wordpress.org/apis/security/sanitizing/)
-- [Escaping data](https://developer.wordpress.org/apis/security/escaping/)
-- [PHP manual: prepared statements](https://www.php.net/manual/en/mysqli.quickstart.prepared-statements.php)
+- Editable homepage: [WordPress Settings API](https://developer.wordpress.org/plugins/settings/settings-api/) and [Media Library](https://developer.wordpress.org/reference/functions/wp_enqueue_media/).
+- School News: [Registering Custom Post Types](https://developer.wordpress.org/plugins/post-types/registering-custom-post-types/) and [WordPress Template Hierarchy](https://developer.wordpress.org/themes/templates/template-hierarchy/).
+- Parent Enquiries: [WordPress Database API (wpdb)](https://developer.wordpress.org/reference/classes/wpdb/) and [WordPress Nonces](https://developer.wordpress.org/apis/security/nonces/).
 
-These links are API documentation and learning references, not a list of third-party code snippets.
+These were used as references during development.
